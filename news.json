@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-27T21:56:26Z",
+  "updated": "2026-11-28T20:53:28Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-          "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-          "published": "Fri, 27 Nov 2026 15:52:00 GMT"
+          "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+          "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+          "published": "Sat, 28 Nov 2026 14:34:51 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-          "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-          "published": "Fri, 27 Nov 2026 13:21:56 GMT"
+          "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+          "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+          "published": "Fri, 27 Nov 2026 22:00:57 GMT"
         },
         {
           "source": "CNBC Top News",
@@ -24,27 +24,33 @@
         },
         {
           "source": "CNBC Top News",
-          "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-          "link": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-          "published": "Fri, 27 Nov 2026 18:20:32 GMT"
+          "title": "AI data center boom strains construction labor across the U.S.",
+          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+          "published": "Sat, 28 Nov 2026 14:00:01 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-          "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-          "published": "Fri, 27 Nov 2026 18:24:06 GMT"
+          "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+          "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+          "published": "Sat, 28 Nov 2026 13:46:46 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-          "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-          "published": "Wed, 25 Nov 2026 21:56:43 GMT"
+          "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+          "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+          "published": "Fri, 27 Nov 2026 13:21:56 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+          "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+          "published": "Sat, 28 Nov 2026 06:00:01 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
@@ -74,12 +80,6 @@
           "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
           "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
           "published": "Wed, 25 Nov 2026 14:18:45 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-          "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-          "published": "Fri, 27 Nov 2026 21:45:41 GMT"
         }
       ]
     }
