@@ -1,50 +1,68 @@
 {
-  "updated": "2026-11-29T21:16:03Z",
+  "updated": "2026-12-01T03:48:10Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-          "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-          "published": "Sun, 29 Nov 2026 20:10:34 GMT"
+          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+          "published": "Mon, 30 Nov 2026 22:34:10 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-          "published": "Sun, 29 Nov 2026 20:05:52 GMT"
+          "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+          "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+          "published": "Tue, 01 Dec 2026 01:12:25 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-          "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-          "published": "Sun, 29 Nov 2026 19:55:37 GMT"
+          "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+          "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+          "published": "Tue, 01 Dec 2026 02:39:40 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-          "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-          "published": "Sun, 29 Nov 2026 13:00:01 GMT"
+          "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+          "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+          "published": "Mon, 30 Nov 2026 22:02:52 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "K-beauty’s global boom draws investors — but can the growth last?",
-          "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-          "published": "Sun, 29 Nov 2026 06:00:02 GMT"
+          "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+          "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "published": "Mon, 30 Nov 2026 21:16:20 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "AI data center boom strains construction labor across the U.S.",
-          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-          "published": "Sat, 28 Nov 2026 14:00:01 GMT"
+          "title": "China restricts exports of humanoid robots — and underlying tech",
+          "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+          "published": "Tue, 01 Dec 2026 02:56:04 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+          "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+          "published": "Tue, 01 Dec 2026 01:12:25 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+          "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "published": "Mon, 30 Nov 2026 11:06:32 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+          "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+          "published": "Mon, 30 Nov 2026 06:43:14 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -62,24 +80,6 @@
           "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
           "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
           "published": "Fri, 27 Nov 2026 06:50:38 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-          "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-          "published": "Thu, 26 Nov 2026 12:46:55 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-          "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-          "published": "Wed, 25 Nov 2026 21:56:43 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-          "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-          "published": "Wed, 25 Nov 2026 14:18:45 GMT"
         }
       ]
     }
