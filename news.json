@@ -1,50 +1,62 @@
 {
-  "updated": "2026-12-02T11:45:37Z",
+  "updated": "2026-12-03T15:49:36Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-          "published": "Wed, 02 Dec 2026 11:34:16 GMT"
+          "title": "Bitcoin plunges 13% as quantum security worries grow",
+          "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "published": "Thu, 03 Dec 2026 14:33:05 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-          "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-          "published": "Wed, 02 Dec 2026 11:17:47 GMT"
+          "title": "Tech companies give markets a scare about encryption. What investors need to know",
+          "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+          "published": "Thu, 03 Dec 2026 14:13:57 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-          "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-          "published": "Wed, 02 Dec 2026 06:43:32 GMT"
+          "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+          "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+          "published": "Thu, 03 Dec 2026 15:00:11 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "MLB begins player lockout after failing to reach new labor deal",
-          "link": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
-          "published": "Wed, 02 Dec 2026 05:34:20 GMT"
+          "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+          "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "published": "Thu, 03 Dec 2026 14:43:28 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-          "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-          "published": "Tue, 01 Dec 2026 19:11:39 GMT"
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "published": "Thu, 03 Dec 2026 15:46:25 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-          "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-          "published": "Wed, 02 Dec 2026 04:20:11 GMT"
+          "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+          "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+          "published": "Thu, 03 Dec 2026 14:33:59 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+          "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+          "published": "Thu, 03 Dec 2026 02:44:30 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Private companies added 76,000 jobs in November, close to expectations",
+          "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+          "published": "Wed, 02 Dec 2026 15:25:52 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -68,18 +80,6 @@
           "title": "Job openings rose in October to highest level in more than two years",
           "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
           "published": "Tue, 01 Dec 2026 17:01:17 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-          "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-          "published": "Tue, 01 Dec 2026 11:23:18 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "South Korea exports more than double in November as chip shipments surge 265%",
-          "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-          "published": "Tue, 01 Dec 2026 08:27:32 GMT"
         }
       ]
     }
