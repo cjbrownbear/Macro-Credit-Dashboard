@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-03T15:49:36Z",
+  "updated": "2026-12-04T21:28:04Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Bitcoin plunges 13% as quantum security worries grow",
-          "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-          "published": "Thu, 03 Dec 2026 14:33:05 GMT"
+          "title": "Bitcoin faces a race against time to prepare for quantum threat",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+          "published": "Fri, 04 Dec 2026 20:52:17 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Tech companies give markets a scare about encryption. What investors need to know",
-          "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-          "published": "Thu, 03 Dec 2026 14:13:57 GMT"
+          "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+          "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+          "published": "Fri, 04 Dec 2026 21:11:46 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-          "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-          "published": "Thu, 03 Dec 2026 15:00:11 GMT"
+          "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+          "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+          "published": "Fri, 04 Dec 2026 20:51:32 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-          "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-          "published": "Thu, 03 Dec 2026 14:43:28 GMT"
+          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+          "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+          "published": "Fri, 04 Dec 2026 20:44:17 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "published": "Thu, 03 Dec 2026 15:46:25 GMT"
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "published": "Fri, 04 Dec 2026 20:45:30 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-          "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-          "published": "Thu, 03 Dec 2026 14:33:59 GMT"
+          "title": "How cryptography guards what matters most: Visualization",
+          "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+          "published": "Fri, 04 Dec 2026 17:38:35 GMT"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "items": [
         {
           "source": "CNBC Economy",
+          "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "published": "Fri, 04 Dec 2026 13:57:27 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+          "published": "Fri, 04 Dec 2026 15:52:20 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+          "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+          "published": "Fri, 04 Dec 2026 06:03:37 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "The big November jobs report will be released Friday. Here's what to expect",
+          "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+          "published": "Thu, 03 Dec 2026 21:28:10 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+          "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+          "published": "Fri, 04 Dec 2026 13:25:44 GMT"
+        },
+        {
+          "source": "CNBC Economy",
           "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
           "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-          "published": "Thu, 03 Dec 2026 02:44:30 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Private companies added 76,000 jobs in November, close to expectations",
-          "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-          "published": "Wed, 02 Dec 2026 15:25:52 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-          "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-          "published": "Wed, 02 Dec 2026 09:18:21 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-          "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-          "published": "Wed, 02 Dec 2026 08:28:24 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-          "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-          "published": "Tue, 01 Dec 2026 19:57:38 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Job openings rose in October to highest level in more than two years",
-          "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-          "published": "Tue, 01 Dec 2026 17:01:17 GMT"
+          "published": "Fri, 04 Dec 2026 09:46:44 GMT"
         }
       ]
     }
