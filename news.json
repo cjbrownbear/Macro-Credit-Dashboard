@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-04T21:28:04Z",
+  "updated": "2026-12-05T21:16:07Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Bitcoin faces a race against time to prepare for quantum threat",
-          "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-          "published": "Fri, 04 Dec 2026 20:52:17 GMT"
+          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+          "published": "Sat, 05 Dec 2026 15:23:35 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-          "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-          "published": "Fri, 04 Dec 2026 21:11:46 GMT"
+          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+          "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+          "published": "Sat, 05 Dec 2026 13:52:30 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-          "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-          "published": "Fri, 04 Dec 2026 20:51:32 GMT"
+          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+          "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+          "published": "Sat, 05 Dec 2026 16:58:33 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-          "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "published": "Fri, 04 Dec 2026 20:44:17 GMT"
+          "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+          "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+          "published": "Sat, 05 Dec 2026 21:09:01 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "published": "Fri, 04 Dec 2026 20:45:30 GMT"
+          "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+          "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+          "published": "Sat, 05 Dec 2026 19:53:50 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "How cryptography guards what matters most: Visualization",
-          "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-          "published": "Fri, 04 Dec 2026 17:38:35 GMT"
+          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+          "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+          "published": "Sat, 05 Dec 2026 12:00:01 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "AI is changing the labor market — even if it’s not killing jobs",
+          "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+          "published": "Sat, 05 Dec 2026 13:00:01 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
@@ -74,12 +80,6 @@
           "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
           "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
           "published": "Fri, 04 Dec 2026 13:25:44 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-          "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-          "published": "Fri, 04 Dec 2026 09:46:44 GMT"
         }
       ]
     }
