@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-05T21:16:07Z",
+  "updated": "2026-12-06T21:15:34Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-          "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-          "published": "Sat, 05 Dec 2026 15:23:35 GMT"
+          "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+          "published": "Sun, 06 Dec 2026 14:19:33 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+          "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+          "published": "Sun, 06 Dec 2026 17:21:36 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+          "published": "Sun, 06 Dec 2026 20:23:06 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "published": "Sun, 06 Dec 2026 10:24:14 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+          "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+          "published": "Sun, 06 Dec 2026 06:00:01 GMT"
         },
         {
           "source": "CNBC Top News",
           "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
           "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
           "published": "Sat, 05 Dec 2026 13:52:30 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-          "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-          "published": "Sat, 05 Dec 2026 16:58:33 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-          "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-          "published": "Sat, 05 Dec 2026 21:09:01 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-          "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-          "published": "Sat, 05 Dec 2026 19:53:50 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-          "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-          "published": "Sat, 05 Dec 2026 12:00:01 GMT"
         }
       ]
     },
@@ -49,7 +49,7 @@
           "source": "CNBC Economy",
           "title": "AI is changing the labor market — even if it’s not killing jobs",
           "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-          "published": "Sat, 05 Dec 2026 13:00:01 GMT"
+          "published": "Sun, 06 Dec 2026 15:06:45 GMT"
         },
         {
           "source": "CNBC Economy",
