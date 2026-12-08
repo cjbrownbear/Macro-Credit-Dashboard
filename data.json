@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06T21:15:33Z",
+  "updated": "2026-12-08T02:57:08Z",
   "overall_status": "tripwire",
   "executive_summary": {
-    "text": "Overall status is Tripwire / Watch. Across the dashboard: 7 healthy, 1 tripwire, 0 stress. Biggest YoY moves: Revolving Consumer Credit (Δ 1y: +55739B (+4.2%)); Initial Jobless Claims (Δ 1y: -37000K (-17.0%)); Job Openings (Δ 1y: +0.57M (+7.9%)).",
-    "updated": "2026-12-06T21:15:33Z",
+    "text": "Overall status is Tripwire / Watch. Across the dashboard: 7 healthy, 1 tripwire, 0 stress. Biggest YoY moves: Revolving Consumer Credit (Δ 1y: +44205B (+3.4%)); Initial Jobless Claims (Δ 1y: -37000K (-17.0%)); Job Openings (Δ 1y: +0.57M (+7.9%)).",
+    "updated": "2026-12-08T02:57:08Z",
     "overall": "tripwire"
   },
   "kpis": [
@@ -195,16 +195,15 @@
       "unit": "usd_b",
       "status": "tripwire",
       "status_label": "Tripwire",
-      "value": 1368452.96,
-      "value_str": "$1,368,453B",
-      "as_of": "Sep 2026",
-      "avg10": 1132548.4830578512,
-      "avg_str": "$1,132,548B",
-      "delta_abs": 55739.3899999999,
-      "delta_pct": 0.04246119738062881,
-      "delta_str": "Δ 1y: +55739B (+4.2%)",
+      "value": 1361299.66,
+      "value_str": "$1,361,300B",
+      "as_of": "Oct 2026",
+      "avg10": 1135861.101157025,
+      "avg_str": "$1,135,861B",
+      "delta_abs": 44205.32999999984,
+      "delta_pct": 0.03356276691282988,
+      "delta_str": "Δ 1y: +44205B (+3.4%)",
       "spark": [
-        1352433.61,
         1342090.48,
         1296965.62,
         1301937.46,
@@ -222,12 +221,13 @@
         1326096.05,
         1327287.7,
         1338182.22,
-        1349979.48,
-        1347844.7,
-        1354418.69,
-        1357122.75,
-        1352154.35,
-        1368452.96
+        1349978.15,
+        1347842.02,
+        1354416.68,
+        1354285.8,
+        1349125.28,
+        1364235.38,
+        1361299.66
       ],
       "definition": "Total revolving consumer credit outstanding (primarily credit cards).",
       "why": "Rapid growth can signal households leaning on credit."
@@ -8596,33 +8596,38 @@
         },
         {
           "date": "2026-04-01",
-          "value": 1349979.48,
-          "value_str": "$1,349,979B"
+          "value": 1349978.15,
+          "value_str": "$1,349,978B"
         },
         {
           "date": "2026-05-01",
-          "value": 1347844.7,
-          "value_str": "$1,347,845B"
+          "value": 1347842.02,
+          "value_str": "$1,347,842B"
         },
         {
           "date": "2026-06-01",
-          "value": 1354418.69,
-          "value_str": "$1,354,419B"
+          "value": 1354416.68,
+          "value_str": "$1,354,417B"
         },
         {
           "date": "2026-07-01",
-          "value": 1357122.75,
-          "value_str": "$1,357,123B"
+          "value": 1354285.8,
+          "value_str": "$1,354,286B"
         },
         {
           "date": "2026-08-01",
-          "value": 1352154.35,
-          "value_str": "$1,352,154B"
+          "value": 1349125.28,
+          "value_str": "$1,349,125B"
         },
         {
           "date": "2026-09-01",
-          "value": 1368452.96,
-          "value_str": "$1,368,453B"
+          "value": 1364235.38,
+          "value_str": "$1,364,235B"
+        },
+        {
+          "date": "2026-10-01",
+          "value": 1361299.66,
+          "value_str": "$1,361,300B"
         }
       ],
       "bench_points": [
@@ -11380,30 +11385,34 @@
         },
         {
           "date": "2026-04-01",
-          "value": 1116715.3308333333
+          "value": 1116715.31975
         },
         {
           "date": "2026-05-01",
-          "value": 1120228.9705833334
+          "value": 1120228.9371666668
         },
         {
           "date": "2026-06-01",
-          "value": 1123724.8368333331
+          "value": 1123724.7866666666
         },
         {
           "date": "2026-07-01",
-          "value": 1127193.4111666668
+          "value": 1127169.71975
         },
         {
           "date": "2026-08-01",
-          "value": 1130582.6124166665
+          "value": 1130533.67875
         },
         {
           "date": "2026-09-01",
-          "value": 1134066.5266666666
+          "value": 1133982.4464999998
+        },
+        {
+          "date": "2026-10-01",
+          "value": 1137418.11225
         }
       ],
-      "summary_text": "Latest: $1,368,453B (Tripwire). Δ 1y: +55739B (+4.2%)."
+      "summary_text": "Latest: $1,361,300B (Tripwire). Δ 1y: +44205B (+3.4%)."
     },
     {
       "key": "JTSJOL_mil",
