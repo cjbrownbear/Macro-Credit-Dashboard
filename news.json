@@ -1,50 +1,74 @@
 {
-  "updated": "2026-12-10T04:05:33Z",
+  "updated": "2026-12-11T06:33:11Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-          "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-          "published": "Wed, 09 Dec 2026 23:53:13 GMT"
+          "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+          "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+          "published": "Fri, 11 Dec 2026 04:27:19 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-          "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-          "published": "Thu, 10 Dec 2026 03:25:23 GMT"
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "published": "Thu, 10 Dec 2026 22:53:34 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-          "published": "Wed, 09 Dec 2026 22:10:57 GMT"
+          "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "published": "Fri, 11 Dec 2026 04:27:10 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-          "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-          "published": "Thu, 10 Dec 2026 03:13:46 GMT"
+          "title": "Nvidia’s China problem: A map through the indictments",
+          "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+          "published": "Thu, 10 Dec 2026 17:31:32 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Senate stumbles on funding proposal, as shutdown looms",
-          "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-          "published": "Thu, 10 Dec 2026 00:08:43 GMT"
+          "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+          "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+          "published": "Fri, 11 Dec 2026 06:02:14 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-          "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-          "published": "Wed, 09 Dec 2026 22:59:12 GMT"
+          "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+          "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+          "published": "Fri, 11 Dec 2026 00:22:24 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+          "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+          "published": "Thu, 10 Dec 2026 19:51:51 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "published": "Thu, 10 Dec 2026 22:57:36 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+          "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+          "published": "Thu, 10 Dec 2026 12:52:50 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+          "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+          "published": "Thu, 10 Dec 2026 16:51:27 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
@@ -56,30 +80,6 @@
           "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
           "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
           "published": "Wed, 09 Dec 2026 21:38:45 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Here is what changed in the new Fed statement",
-          "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-          "published": "Wed, 09 Dec 2026 19:17:00 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-          "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-          "published": "Wed, 09 Dec 2026 17:41:15 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-          "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-          "published": "Wed, 09 Dec 2026 03:15:59 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-          "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-          "published": "Wed, 09 Dec 2026 02:19:47 GMT"
         }
       ]
     }
