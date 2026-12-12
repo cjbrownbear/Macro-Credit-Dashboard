@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-11T06:33:11Z",
+  "updated": "2026-12-12T06:30:39Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-          "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-          "published": "Fri, 11 Dec 2026 04:27:19 GMT"
+          "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+          "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+          "published": "Fri, 11 Dec 2026 22:29:18 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-          "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-          "published": "Thu, 10 Dec 2026 22:53:34 GMT"
+          "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+          "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+          "published": "Sat, 12 Dec 2026 02:05:02 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-          "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-          "published": "Fri, 11 Dec 2026 04:27:10 GMT"
+          "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+          "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+          "published": "Fri, 11 Dec 2026 21:41:41 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Nvidia’s China problem: A map through the indictments",
-          "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-          "published": "Thu, 10 Dec 2026 17:31:32 GMT"
+          "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+          "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+          "published": "Fri, 11 Dec 2026 21:42:31 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-          "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-          "published": "Fri, 11 Dec 2026 06:02:14 GMT"
+          "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+          "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+          "published": "Fri, 11 Dec 2026 21:43:24 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-          "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-          "published": "Fri, 11 Dec 2026 00:22:24 GMT"
+          "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+          "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+          "published": "Sat, 12 Dec 2026 00:45:12 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+          "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+          "published": "Fri, 11 Dec 2026 20:37:45 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -74,12 +80,6 @@
           "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
           "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
           "published": "Wed, 09 Dec 2026 22:59:12 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-          "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-          "published": "Wed, 09 Dec 2026 21:38:45 GMT"
         }
       ]
     }
