@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-13T05:11:16Z",
+  "updated": "2026-12-14T04:21:45Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-          "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-          "published": "Sat, 12 Dec 2026 20:28:14 GMT"
+          "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+          "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+          "published": "Mon, 14 Dec 2026 03:58:22 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Trump signs funding bill to avoid government shutdown",
-          "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-          "published": "Sat, 12 Dec 2026 22:01:53 GMT"
+          "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+          "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+          "published": "Mon, 14 Dec 2026 03:13:05 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-          "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-          "published": "Sat, 12 Dec 2026 12:00:01 GMT"
+          "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+          "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+          "published": "Sun, 13 Dec 2026 23:00:01 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-          "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-          "published": "Sat, 12 Dec 2026 18:00:01 GMT"
+          "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+          "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+          "published": "Mon, 14 Dec 2026 03:17:35 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-          "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-          "published": "Fri, 11 Dec 2026 22:29:18 GMT"
+          "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+          "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+          "published": "Mon, 14 Dec 2026 03:39:23 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-          "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-          "published": "Sat, 12 Dec 2026 13:00:01 GMT"
+          "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+          "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+          "published": "Sun, 13 Dec 2026 22:47:31 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+          "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+          "published": "Sun, 13 Dec 2026 22:47:31 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
@@ -74,12 +80,6 @@
           "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
           "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
           "published": "Thu, 10 Dec 2026 16:51:27 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-          "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-          "published": "Wed, 09 Dec 2026 22:59:12 GMT"
         }
       ]
     }
