@@ -1,50 +1,68 @@
 {
-  "updated": "2026-12-15T10:46:09Z",
+  "updated": "2026-12-16T06:31:05Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-          "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-          "published": "Tue, 15 Dec 2026 09:10:31 GMT"
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+          "published": "Wed, 16 Dec 2026 04:13:32 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-          "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-          "published": "Tue, 15 Dec 2026 10:00:01 GMT"
+          "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+          "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+          "published": "Wed, 16 Dec 2026 05:00:22 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Read the email threatening to end the Lakers' TV deal",
-          "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-          "published": "Tue, 15 Dec 2026 10:29:23 GMT"
+          "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+          "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+          "published": "Wed, 16 Dec 2026 02:54:29 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-          "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-          "published": "Tue, 15 Dec 2026 08:33:48 GMT"
+          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+          "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+          "published": "Wed, 16 Dec 2026 01:30:39 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-          "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-          "published": "Mon, 14 Dec 2026 23:51:05 GMT"
+          "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+          "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+          "published": "Wed, 16 Dec 2026 01:16:48 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-          "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-          "published": "Tue, 15 Dec 2026 10:15:42 GMT"
+          "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+          "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+          "published": "Tue, 15 Dec 2026 21:46:32 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+          "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+          "published": "Wed, 16 Dec 2026 01:30:39 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "The economy isn't doing Main Street many favors",
+          "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+          "published": "Tue, 15 Dec 2026 17:00:32 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+          "published": "Tue, 15 Dec 2026 15:45:12 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -62,24 +80,6 @@
           "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
           "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
           "published": "Mon, 14 Dec 2026 14:21:00 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-          "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-          "published": "Mon, 14 Dec 2026 13:08:20 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-          "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-          "published": "Fri, 11 Dec 2026 20:37:45 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-          "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-          "published": "Thu, 10 Dec 2026 19:51:51 GMT"
         }
       ]
     }
