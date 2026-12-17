@@ -1,50 +1,74 @@
 {
-  "updated": "2026-12-16T21:41:23Z",
+  "updated": "2026-12-17T18:23:06Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-          "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-          "published": "Wed, 16 Dec 2026 19:37:50 GMT"
+          "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+          "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+          "published": "Thu, 17 Dec 2026 17:40:41 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-          "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-          "published": "Wed, 16 Dec 2026 15:27:07 GMT"
+          "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+          "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+          "published": "Thu, 17 Dec 2026 16:17:21 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-          "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-          "published": "Wed, 16 Dec 2026 21:29:28 GMT"
+          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+          "published": "Thu, 17 Dec 2026 16:27:31 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-          "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-          "published": "Wed, 16 Dec 2026 21:00:15 GMT"
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+          "published": "Thu, 17 Dec 2026 18:01:52 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
-          "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-          "published": "Wed, 16 Dec 2026 21:06:02 GMT"
+          "title": "Nike is set to report earnings after the bell. Here's what to expect",
+          "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "published": "Thu, 17 Dec 2026 17:00:01 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-          "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-          "published": "Wed, 16 Dec 2026 21:18:51 GMT"
+          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+          "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+          "published": "Thu, 17 Dec 2026 18:13:56 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "published": "Thu, 17 Dec 2026 15:09:51 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+          "published": "Thu, 17 Dec 2026 08:56:23 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+          "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+          "published": "Thu, 17 Dec 2026 03:52:12 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+          "published": "Thu, 17 Dec 2026 00:01:01 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -56,30 +80,6 @@
           "title": "The economy isn't doing Main Street many favors",
           "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
           "published": "Tue, 15 Dec 2026 17:00:32 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-          "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-          "published": "Tue, 15 Dec 2026 15:45:12 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-          "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-          "published": "Tue, 15 Dec 2026 03:30:00 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-          "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-          "published": "Mon, 14 Dec 2026 11:07:32 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-          "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-          "published": "Mon, 14 Dec 2026 14:21:00 GMT"
         }
       ]
     }
