@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-17T18:23:06Z",
+  "updated": "2026-12-18T18:04:26Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-          "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-          "published": "Thu, 17 Dec 2026 17:40:41 GMT"
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "published": "Fri, 18 Dec 2026 18:03:43 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-          "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-          "published": "Thu, 17 Dec 2026 16:17:21 GMT"
+          "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+          "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+          "published": "Fri, 18 Dec 2026 15:15:23 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-          "published": "Thu, 17 Dec 2026 16:27:31 GMT"
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+          "published": "Fri, 18 Dec 2026 17:11:02 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-          "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-          "published": "Thu, 17 Dec 2026 18:01:52 GMT"
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+          "published": "Fri, 18 Dec 2026 17:02:45 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Nike is set to report earnings after the bell. Here's what to expect",
-          "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-          "published": "Thu, 17 Dec 2026 17:00:01 GMT"
+          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+          "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+          "published": "Fri, 18 Dec 2026 17:50:23 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-          "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-          "published": "Thu, 17 Dec 2026 18:13:56 GMT"
+          "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+          "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+          "published": "Fri, 18 Dec 2026 17:37:18 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "published": "Fri, 18 Dec 2026 03:58:03 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -74,12 +80,6 @@
           "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
           "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
           "published": "Wed, 16 Dec 2026 01:30:39 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "The economy isn't doing Main Street many favors",
-          "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-          "published": "Tue, 15 Dec 2026 17:00:32 GMT"
         }
       ]
     }
