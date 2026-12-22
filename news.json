@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-21T21:39:00Z",
+  "updated": "2026-12-22T19:53:54Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-          "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-          "published": "Mon, 21 Dec 2026 20:57:21 GMT"
+          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+          "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+          "published": "Tue, 22 Dec 2026 19:53:29 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-          "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-          "published": "Mon, 21 Dec 2026 21:37:21 GMT"
+          "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+          "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+          "published": "Tue, 22 Dec 2026 13:12:44 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-          "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-          "published": "Mon, 21 Dec 2026 20:09:14 GMT"
+          "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+          "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+          "published": "Tue, 22 Dec 2026 18:44:50 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-          "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-          "published": "Mon, 21 Dec 2026 21:04:44 GMT"
+          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+          "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+          "published": "Tue, 22 Dec 2026 17:03:30 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-          "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-          "published": "Mon, 21 Dec 2026 21:07:17 GMT"
+          "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+          "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+          "published": "Tue, 22 Dec 2026 17:22:19 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-          "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-          "published": "Mon, 21 Dec 2026 21:13:10 GMT"
+          "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+          "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+          "published": "Tue, 22 Dec 2026 17:30:01 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+          "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+          "published": "Tue, 22 Dec 2026 02:48:32 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -74,12 +80,6 @@
           "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
           "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
           "published": "Thu, 17 Dec 2026 00:01:01 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-          "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-          "published": "Wed, 16 Dec 2026 01:30:39 GMT"
         }
       ]
     }
