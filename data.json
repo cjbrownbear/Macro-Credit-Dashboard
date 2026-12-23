@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T19:53:53Z",
+  "updated": "2026-12-23T19:34:19Z",
   "overall_status": "tripwire",
   "executive_summary": {
     "text": "Overall status is Tripwire / Watch. Across the dashboard: 7 healthy, 1 tripwire, 0 stress. Biggest YoY moves: Initial Jobless Claims (Δ 1y: -54000K (-23.0%)); Revolving Consumer Credit (Δ 1y: +44205B (+3.4%)); Job Openings (Δ 1y: +0.57M (+7.9%)).",
-    "updated": "2026-12-22T19:53:53Z",
+    "updated": "2026-12-23T19:34:18Z",
     "overall": "tripwire"
   },
   "kpis": [
@@ -54851,23 +54851,28 @@
         },
         {
           "date": "2026-07-01",
-          "value": 18394.0,
-          "value_str": "$18,394B"
+          "value": 18402.6,
+          "value_str": "$18,403B"
         },
         {
           "date": "2026-08-01",
-          "value": 18401.5,
-          "value_str": "$18,402B"
+          "value": 18411.5,
+          "value_str": "$18,412B"
         },
         {
           "date": "2026-09-01",
-          "value": 18367.5,
+          "value": 18367.8,
           "value_str": "$18,368B"
         },
         {
           "date": "2026-10-01",
-          "value": 18460.3,
-          "value_str": "$18,460B"
+          "value": 18454.9,
+          "value_str": "$18,455B"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 18509.0,
+          "value_str": "$18,509B"
         }
       ],
       "bench_points": [
@@ -58069,19 +58074,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 16539.789166666666
+          "value": 16539.860833333332
         },
         {
           "date": "2026-08-01",
-          "value": 16574.995833333334
+          "value": 16575.150833333333
         },
         {
           "date": "2026-09-01",
-          "value": 16609.649166666666
+          "value": 16609.806666666664
         },
         {
           "date": "2026-10-01",
-          "value": 16644.856666666667
+          "value": 16644.969166666666
+        },
+        {
+          "date": "2026-11-01",
+          "value": 16680.264166666668
         }
       ],
       "summary_text": "Latest reading shown with a 10-year rolling mean benchmark."

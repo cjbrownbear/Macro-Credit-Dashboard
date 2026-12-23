@@ -1,50 +1,62 @@
 {
-  "updated": "2026-12-22T19:53:54Z",
+  "updated": "2026-12-23T19:34:19Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
-          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-          "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-          "published": "Tue, 22 Dec 2026 19:53:29 GMT"
+          "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+          "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+          "published": "Wed, 23 Dec 2026 17:48:13 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-          "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-          "published": "Tue, 22 Dec 2026 13:12:44 GMT"
+          "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+          "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+          "published": "Wed, 23 Dec 2026 18:50:01 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-          "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-          "published": "Tue, 22 Dec 2026 18:44:50 GMT"
+          "title": "Republicans are losing faith in the economy under Trump, surveys show",
+          "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+          "published": "Wed, 23 Dec 2026 15:03:18 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-          "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-          "published": "Tue, 22 Dec 2026 17:03:30 GMT"
+          "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+          "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+          "published": "Wed, 23 Dec 2026 17:54:37 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-          "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-          "published": "Tue, 22 Dec 2026 17:22:19 GMT"
+          "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+          "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+          "published": "Wed, 23 Dec 2026 18:14:15 GMT"
         },
         {
           "source": "CNBC Top News",
-          "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-          "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-          "published": "Tue, 22 Dec 2026 17:30:01 GMT"
+          "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+          "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+          "published": "Wed, 23 Dec 2026 13:15:02 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "published": "Wed, 23 Dec 2026 15:16:06 GMT"
+        },
+        {
+          "source": "CNBC Economy",
+          "title": "Japan’s megabanks are betting billions on India’s credit boom",
+          "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "published": "Wed, 23 Dec 2026 05:07:39 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -68,18 +80,6 @@
           "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
           "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
           "published": "Thu, 17 Dec 2026 08:56:23 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-          "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-          "published": "Thu, 17 Dec 2026 03:52:12 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-          "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-          "published": "Thu, 17 Dec 2026 00:01:01 GMT"
         }
       ]
     }
