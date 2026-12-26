@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T19:17:30Z",
+  "updated": "2026-12-26T18:01:34Z",
   "overall_status": "tripwire",
   "executive_summary": {
     "text": "Overall status is Tripwire / Watch. Across the dashboard: 7 healthy, 1 tripwire, 0 stress. Biggest YoY moves: Revolving Consumer Credit (Δ 1y: +44205B (+3.4%)); Initial Jobless Claims (Δ 1y: -43000K (-19.2%)); Job Openings (Δ 1y: +0.57M (+7.9%)).",
-    "updated": "2026-12-25T19:17:29Z",
+    "updated": "2026-12-26T18:01:34Z",
     "overall": "tripwire"
   },
   "kpis": [
