@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T23:47:28Z",
+  "updated": "2026-12-31T20:30:24Z",
   "overall_status": "tripwire",
   "executive_summary": {
-    "text": "Overall status is Tripwire / Watch. Across the dashboard: 7 healthy, 1 tripwire, 0 stress. Biggest YoY moves: Revolving Consumer Credit (Δ 1y: +44205B (+3.4%)); Initial Jobless Claims (Δ 1y: -43000K (-19.2%)); Job Openings (Δ 1y: +0.57M (+7.9%)).",
-    "updated": "2026-12-30T23:47:27Z",
+    "text": "Overall status is Tripwire / Watch. Across the dashboard: 7 healthy, 1 tripwire, 0 stress. Biggest YoY moves: Revolving Consumer Credit (Δ 1y: +44205B (+3.4%)); Initial Jobless Claims (Δ 1y: -27000K (-12.6%)); Job Openings (Δ 1y: +0.57M (+7.9%)).",
+    "updated": "2026-12-31T20:30:24Z",
     "overall": "tripwire"
   },
   "kpis": [
@@ -330,16 +330,15 @@
       "unit": "thou",
       "status": "healthy",
       "status_label": "Healthy",
-      "value": 181000.0,
-      "value_str": "181,000K",
+      "value": 188000.0,
+      "value_str": "188,000K",
       "as_of": "Dec 2026",
-      "avg10": 359053.6398467433,
-      "avg_str": "359,054K",
-      "delta_abs": -43000.0,
-      "delta_pct": -0.19196428571428573,
-      "delta_str": "Δ 1y: -43000K (-19.2%)",
+      "avg10": 358921.4559386973,
+      "avg_str": "358,921K",
+      "delta_abs": -27000.0,
+      "delta_pct": -0.12558139534883722,
+      "delta_str": "Δ 1y: -27000K (-12.6%)",
       "spark": [
-        209000.0,
         189000.0,
         198000.0,
         200000.0,
@@ -361,8 +360,9 @@
         191000.0,
         181000.0,
         195000.0,
-        181000.0,
-        181000.0
+        180000.0,
+        182000.0,
+        188000.0
       ],
       "definition": "Weekly initial claims for unemployment insurance.",
       "why": "Claims are a fast-turn labor stress signal; spikes can precede higher unemployment."
@@ -38316,13 +38316,18 @@
         },
         {
           "date": "2026-12-12",
-          "value": 181000.0,
-          "value_str": "181,000K"
+          "value": 180000.0,
+          "value_str": "180,000K"
         },
         {
           "date": "2026-12-19",
-          "value": 181000.0,
-          "value_str": "181,000K"
+          "value": 182000.0,
+          "value_str": "182,000K"
+        },
+        {
+          "date": "2026-12-26",
+          "value": 188000.0,
+          "value_str": "188,000K"
         }
       ],
       "bench_points": [
@@ -50792,14 +50797,18 @@
         },
         {
           "date": "2026-12-12",
-          "value": 217708.33333333334
+          "value": 217700.0
         },
         {
           "date": "2026-12-19",
           "value": 217325.0
+        },
+        {
+          "date": "2026-12-26",
+          "value": 217000.0
         }
       ],
-      "summary_text": "Latest: 181,000K (Healthy). Δ 1y: -43000K (-19.2%)."
+      "summary_text": "Latest: 188,000K (Healthy). Δ 1y: -27000K (-12.6%)."
     },
     {
       "key": "DSPIC96_bil_usd",
@@ -62078,6 +62087,7 @@
     "2026-11-28",
     "2026-12-05",
     "2026-12-12",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-26"
   ]
 }

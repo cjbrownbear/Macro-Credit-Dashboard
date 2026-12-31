@@ -1,50 +1,56 @@
 {
-  "updated": "2026-12-30T23:47:28Z",
+  "updated": "2026-12-31T20:30:25Z",
   "sections": [
     {
       "title": "Credit / consumer stress",
       "items": [
         {
           "source": "CNBC Top News",
+          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+          "published": "Thu, 31 Dec 2026 17:03:21 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+          "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "published": "Thu, 31 Dec 2026 19:21:31 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "Energy investing outlook for 2027: Four themes to watch",
+          "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+          "published": "Thu, 31 Dec 2026 17:02:05 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+          "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+          "published": "Thu, 31 Dec 2026 16:20:58 GMT"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+          "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+          "published": "Thu, 31 Dec 2026 17:37:44 GMT"
+        },
+        {
+          "source": "CNBC Top News",
           "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
           "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
           "published": "Wed, 30 Dec 2026 23:13:14 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Restaurant bankruptcies hit record high in 2026",
-          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-          "published": "Wed, 30 Dec 2026 17:39:28 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Google says the Gemini hack was material. It hasn’t said why",
-          "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-          "published": "Wed, 30 Dec 2026 18:24:15 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Prediction market traders are split on rate outlook for 2027",
-          "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-          "published": "Wed, 30 Dec 2026 19:47:49 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-          "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-          "published": "Wed, 30 Dec 2026 16:35:48 GMT"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-          "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-          "published": "Wed, 30 Dec 2026 13:25:09 GMT"
         }
       ]
     },
     {
       "title": "Labor / macro signals",
       "items": [
+        {
+          "source": "CNBC Economy",
+          "title": "China's factory activity contracts for a third straight month",
+          "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "published": "Thu, 31 Dec 2026 02:42:53 GMT"
+        },
         {
           "source": "CNBC Economy",
           "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -74,12 +80,6 @@
           "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
           "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
           "published": "Fri, 18 Dec 2026 03:58:03 GMT"
-        },
-        {
-          "source": "CNBC Economy",
-          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-          "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-          "published": "Thu, 17 Dec 2026 15:09:51 GMT"
         }
       ]
     }
